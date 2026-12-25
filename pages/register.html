@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Халилова: регистрация</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body id="top">
+    <header>
+        <h1>Персональный сайт Халиловой Ксении</h1>
+        <nav>
+ <ul>
+            <li><a href="../index.html">главная</a></li>
+            <li><a href="news.html">новости</a></li>
+            <li><a href="../pages/personal.html">личный кабинет</a></li>
+            <li><a href="../pages/works/work.html">мои работы</a></li>
+            <li><a href="../pages/login.html">вход</a></li>
+            <li><a href="../pages/register.html">регистрация</a></li>
+        </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Регистрация</h2>
+        <form action="" method="post">
+            <p>
+                <label for="surname">Фамилия:</label>
+                <input type="text" id="surname" name="surname" required>
+            </p>
+            <p>
+                <label for="name">Имя:</label>
+                <input type="text" id="name" name="name" required>
+            </p>
+            <p>
+                <label for="patronymic">Отчество:</label>
+                <input type="text" id="patronymic" name="patronymic">
+            </p>
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </p>
+            <p>
+                <label for="birthdate">Дата рождения:</label>
+                <input type="date" id="birthdate" name="birthdate" required>
+            </p>
+            <p>
+                <label for="pass">Пароль:</label>
+                <input type="password" id="pass" name="password" required>
+            </p>
+            <p>
+                <label for="confirm">Подтверждение пароля:</label>
+                <input type="password" id="confirm" name="confirm" required>
+            </p>
+            <p>
+                <label>
+                    <input type="checkbox" name="agree" required> 
+                    Согласие на обработку персональных данных
+                </label>
+            </p>
+            <p>
+                <input type="submit" value="Зарегистрироваться">
+            </p>
+        </form>
+    </main>
+    <footer>
+        <p>2026</p>
+    </footer>
+</body>
+</html>
