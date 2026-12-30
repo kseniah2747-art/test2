@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e6e6e6;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    padding: 20px;
+}
+
+.header {
+    background: #000000;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 6px solid #ff3b00;
+    margin-bottom: 20px;
+}
+
+.header h1 { font-size: 24px; margin-bottom: 10px; }
+
+.nav-item {
+    display: inline-block;
+    color: #ffffff;
+    background: #222222;
+    padding: 8px 14px;
+    text-decoration: none;
+    margin: 4px;
+}
+
+.nav-item:hover {
+    background: #ff3b00;
+    color: #000000;
+}
+
+.main {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 25px;
+    border: 2px solid #000000;
+}
+
+.main h2 { font-size: 22px; margin-bottom: 20px; }
+.main h3 { font-size: 18px; margin-top: 25px; margin-bottom: 8px; color: #ff3b00; }
+.main p { margin-bottom: 20px; }
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    background: #000000;
+    color: #ffffff;
+    border-top: 6px solid #ff3b00;
+}
+
+.footer a { color: #ff3b00; }
+
+.c1 { text-align: center; }
+.c2 { text-indent: 40px; }
+.c3 { line-height: 1.8; }
+.c4 { font-family: "Courier New", monospace; }
+.c5 { font-style: italic; }
+.c6 { font-variant: small-caps; }
+.c7 { font-weight: bold; }
+.c8 { font-size: 20px; }
+.c9 { color: #ff3b00; }
+.c10 { font: oblique 17px/1.5 Georgia, serif; }
+
+#i11 { text-decoration: underline; }
+#i12 { text-transform: uppercase; }
+#i13 { letter-spacing: 2px; }
+#i14 { word-spacing: 8px; }
+#i15 { text-shadow: 2px 2px 2px #777777; }
+
+#i16 { line-height: 1.6; }
+.super-text { vertical-align: super; font-size: 12px; color: #ff3b00; }
+
+#i17 { text-align: justify; }
+#i18 { font-weight: 300; }
+#i19 { font-size: 130%; }
+#i20 { color: rgb(0, 128, 128); }
+#i21 {
+    text-align: right;
+    font-style: italic;
+    color: #2c3e50;
+}

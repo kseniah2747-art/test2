@@ -1,0 +1,74 @@
+header {
+    background: #cccccc;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+header .logo {
+    width: 100px;
+    height: 65px;
+    background: white;
+    border: 3px solid black;
+    text-align: center;
+    line-height: 65px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+}
+
+header li {
+    
+    margin-right: 15px;
+}
+header a {
+    color: black;
+    text-decoration: none;
+    background: white;
+    padding: 5px 10px;
+}
+
+section {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+article {
+    width: 230px;
+    margin: 10px;
+    border: 1px solid black;
+    text-align: center;
+}
+
+.img {
+    width: 100%;
+    height: 220px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.watch1 { background-image: url("img/watch1.jpg"); }
+.watch2 { background-image: url("img/watch2.jpg"); }
+.watch3 { background-image: url("img/watch3.jpg"); }
+.watch4 { background-image: url("img/watch4.jpg"); }
+.watch5 { background-image: url("img/watch5.jpg"); }
+.watch6 { background-image: url("img/watch6.jpg"); }
+.watch7 { background-image: url("img/watch7.jpg"); }
+.watch8 { background-image: url("img/watch8.jpg"); }
+
+.star {
+    float: right;
+    margin: 5px;
+}
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

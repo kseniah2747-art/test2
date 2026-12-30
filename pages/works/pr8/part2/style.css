@@ -1,0 +1,141 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+}
+
+.wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 20px;
+    border: 1px solid #cccccc;
+}
+
+.site-header {
+    border-bottom: 4px solid #000000;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.logo {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    background: #ff3b00;
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 50px;
+    vertical-align: middle;
+}
+
+.site-title {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 10px;
+}
+
+.site-title h1 {
+    font-size: 24px;
+    margin: 0;
+    color: #000000;
+}
+
+.site-title p {
+    font-size: 14px;
+    margin: 0;
+    color: #555555;
+}
+
+.top-menu ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+    background: #000000;
+}
+
+.top-menu li {
+    display: inline-block;
+}
+
+.top-menu a {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-size: 14px;
+}
+
+.top-menu a:hover {
+    background: #ff3b00;
+    color: #000000;
+}
+
+.card {
+    border: 1px solid #333333;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.card h2 {
+    margin-top: 0;
+    font-size: 22px;
+    color: #000000;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: justify;
+    margin: 0 0 10px 0;
+}
+
+.float-img {
+    float: left;
+    width: 220px;
+    height: 150px;
+    margin: 0 15px 10px 0; /* справа 15px, снизу 10px */
+    border: 1px solid #000000;
+}
+
+.more {
+    text-align: right;
+    clear: both; /* чтобы не наезжала на картинку */
+}
+
+.more a {
+    color: #0000ee;
+    font-size: 14px;
+}
+
+.bottom-menu {
+    border-top: 2px solid #000000;
+    padding-top: 15px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.bottom-menu ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.bottom-menu li {
+    display: inline-block;
+}
+
+.bottom-menu a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 0 10px;
+}
+
+.bottom-menu a:hover {
+    color: #ff3b00;
+    text-decoration: underline;
+}

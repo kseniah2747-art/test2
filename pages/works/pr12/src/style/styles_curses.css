@@ -1,0 +1,63 @@
+/* ================= КУРСЫ ================= */
+.course-card{
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px 22px;
+  transition: transform .2s, border-color .2s;
+}
+.course-card:hover{
+  transform: translateY(-4px);
+  border-color: rgba(79,140,255,.45);
+}
+
+.course-top{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.chip{
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.chip-frontend{ background: rgba(79,140,255,.18); color: #9ec2ff; }
+.chip-backend{ background: rgba(52,211,153,.18); color: #86efac; }
+.chip-devops{ background: rgba(251,191,36,.18); color: #fcd34d; }
+.chip-security{ background: rgba(248,113,113,.18); color: #fca5a5; }
+.chip-data{ background: rgba(167,139,250,.18); color: #c4b5fd; }
+
+.course-duration{ font-size: 13px; color: var(--muted); }
+
+.course-card h3{ margin: 0 0 10px; font-size: 19px; }
+.course-card p{ margin: 0 0 16px; color: var(--muted); font-size: 15px; }
+
+.course-meta{
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+  font-size: 14px;
+  color: var(--muted);
+  display: grid;
+  gap: 6px;
+}
+.course-meta li::before{
+  content: "▸ ";
+  color: var(--accent);
+}
+
+.course-bottom{
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+.price{ font-size: 20px; font-weight: 800; }
